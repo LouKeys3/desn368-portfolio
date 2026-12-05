@@ -51,14 +51,12 @@ I used AI in in this page design and especially for code debugging and helping m
   border-radius: 10px;
   border: 2px solid var(--secondary);
 }
+2. now the about me title and text seem good but not the profile picture seems far away from the content  and isolated. also when frame is in mobile view it looks not centered?? how do i solve this??
 
-2. my links are still changing color after I click them because of :visited—how do I style :link,:visited, :hover, and :active properly so they don't look broken
+3. my links are still changing color after I click them because of :visited—how do I style :link,:visited, :hover, and :active properly so they don't look broken
 
-3. my GitHub Pages deploy keeps failing with an error about multiple github-pages artifacts even after I made a small change—how do I fix it?
+4. my GitHub Pages deploy keeps failing with an error about multiple github-pages artifacts even after I made a small change—how do I fix it?
 
-4. now how do i upload a code i downloaded from my codepens to folders i have created without losing the connection between the pages in te downloaded code from the codepen for exaample index.html and case-study.html together with their styling style.css.
+5. now how do i upload a code i downloaded from my codepens to folders i have created without losing the connection between the pages in te downloaded code from the codepen for exaample index.html and case-study.html together with their styling style.css.
 
-5. i want to include favicon to this page i have already downloaded it from favicon generator into folder named assets.?
-
-6. 
-
+6. i want to include favicon to this page i have already downloaded it from favicon generator into folder named assets.?

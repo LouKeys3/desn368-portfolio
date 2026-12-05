@@ -167,22 +167,21 @@ section {
   transform: translateY(0);
 }
 
-/* about*/
+/* about */
 .about-grid {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 2rem;
-  align-items: start;
+  align-items: center;
 }
 
-.about-grid p {
-  margin-top: 0;
+.about-text p {
+  margin-bottom: 0;
   max-width: 60ch;
 }
 
 .about-grid figure {
   margin: 0;
-  justify-self: end;
 }
 
 .about-grid img {
