@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Louis Keys | Responsive Websites &amp; Clean Front-End Layouts</title>
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/portfolio.css">
+    </head>
+    <body>
+        <!-- header and navigation section-->
+        <header>
+            <a class="brand" href="#hero">Louis Keys</a>
+            <nav aria-label="Main">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            </nav>
+        </header>
+
+        <!--main contnent-->
+        <main>
+            <section id="hero">
+            <h1>Responsive Websites &amp; Clean Front-End Layouts</h1>
+            <p>I make responsive websites and clean front-end layouts for small local businesses and independent creators.</p>
+            <a class="cta-button" href="#contact">Book a call</a>
+            </section>
+
+            <!--about me section-->
+            <section id="about">
+            <h2>About</h2>
+            <div class="about-grid">
+                <p>
+                I&rsquo;m Louis Keys, a web design and front-end student building responsive, accessible layouts with HTML, CSS, and Figma. I focus on clear structure, readable typography, and practical interfaces that work smoothly across screens.
+                </p>
+                <figure>
+                <img src="images/profile.png" alt="Portrait or profile image for Louis Keys">
+                </figure>
+            </div>
+            </section>
+            <!--my services-->
+            <section id="services">
+            <h2>Services</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                <h3>1. Responsive Landing Pages &amp; Multi-Page Sites</h3>
+                <p>Custom websites structured with semantic HTML and CSS that adapt cleanly from mobile phones to desktop screens.</p>
+                </article>
+                <article class="service-card">
+                <h3>2. Mobile-First Layout &amp; Flexbox/CSS Fixes</h3>
+                <p>Clean spacing, aligned grids, and breakpoint adjustments so existing pages stop overflowing or breaking on small screens.</p>
+                </article>
+                <article class="service-card">
+                <h3>3. Design-to-Code Implementation (Figma to HTML/CSS)</h3>
+                <p>Translating Figma prototypes, type scales, and color systems into live, readable front-end code.</p>
+                </article>
+            </div>
+            </section>
+
+            <!--my work-->
+            <section id="work">
+            <h2>Work</h2>
+            <div class="work-grid">
+                <article class="work-card">
+                <img src="images/recipe.png" alt="Preview of the Classic Chocolate Chip Cookie Recipe page">
+                <h3>Classic Chocolate Chip Cookie Recipe</h3>
+                <p>A semantic HTML recipe page structured with clean lists, step-by-step instructions, and readable typography.</p>
+                <a href="projects/recipe/">View Project</a>
+                </article>
+
+                <article class="work-card">
+                <img src="images/tribute.png" alt="Preview of the Albert Einstein Tribute Page">
+                <h3>Albert Einstein Tribute Page</h3>
+                <p>An accessible biography and timeline layout designed in Figma and built with custom CSS variables and Flexbox.</p>
+                <a href="projects/tribute/">View Project</a>
+                </article>
+
+                <article class="work-card">
+                <img src="images/field-guide.png" alt="Preview of the Beginner&rsquo;s Guide to Houseplants field guide">
+                <h3>Beginner&rsquo;s Guide to Houseplants</h3>
+                <p>A responsive two-page interactive field guide with a sticky sidebar, case study, and mobile breakpoint.</p>
+                <a href="projects/field-guide/">View Project</a>
+                </article>
+
+                <article class="work-card">
+                <img src="images/service-sample.png" alt="Preview of responsive front-end layout and portfolio work">
+                <h3>Responsive Front-End Layout Sample</h3>
+                <p>A front-end layout sample demonstrating mobile-first spacing, custom CSS variables, and accessible navigation.</p>
+                <a href="learning-log.html">View Work</a>
+                </article>
+            </div>
+            </section>
+            <!--contact form-->
+            <section id="contact">
+            <h2>Contact</h2>
+            <p>Have a project in mind? Send a message below.</p>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="0c9b297e-1549-43b2-81d2-7229e71d1040">
+                <input type="hidden" name="redirect" value="https://loukeys3.github.io/desn368-portfolio/thanks.html">
+                <input type="checkbox" name="botcheck" style="display: none;">
+
+                <p>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+                </p>
+                <p>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </p>
+                <p>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your website or layout goals..." required></textarea>
+                </p>
+                <p>
+                <button type="submit">Send Message</button>
+                </p>
+            </form>
+            </section>
+        </main>
+        <!--foter section-->
+        <footer>
+            <div class="footer-links">
+            <a href="https://github.com/LouKeys3" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="reflection.html">Read Reflection</a>
+            </div>
+            <p>&copy; 2026 Louis Keys. All rights reserved.</p>
+            <p>Built with HTML, CSS, and Figma. Co-created with AI assistance for copy drafting and layout troubleshooting.</p>
+        </footer>
+    </body>
+</html>
