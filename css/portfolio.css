@@ -116,7 +116,7 @@ section {
   scroll-margin-top: 1rem;
 }
 
-/* hero & Keyframe Animation === */
+/* hero & keyframe animation */
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
@@ -140,7 +140,7 @@ section {
   font-size: 18px;
 }
 
-.cta-button {
+.call-button {
   display: inline-block;
   padding: 0.85rem 1.75rem;
   background-color: var(--accent);
@@ -152,18 +152,18 @@ section {
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.cta-button:link,
-.cta-button:visited {
+.call-button:link,
+.call-button:visited {
   color: var(--bg);
 }
 
-.cta-button:hover {
+.call-button:hover {
   background-color: var(--success);
   color: var(--bg);
   transform: translateY(-2px);
 }
 
-.cta-button:active {
+.call-button:active {
   transform: translateY(0);
 }
 
@@ -172,14 +172,21 @@ section {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 2rem;
-  align-items: center;
+  align-items: start;
+}
+
+.about-grid p {
+  margin-top: 0;
+  max-width: 60ch;
 }
 
 .about-grid figure {
   margin: 0;
+  justify-self: end;
 }
 
 .about-grid img {
+  max-width: 260px;
   border-radius: 10px;
   border: 2px solid var(--secondary);
 }
@@ -327,7 +334,7 @@ footer {
     animation: none;
   }
 
-  .cta-button,
+  .call-button,
   .work-card {
     transition: none;
   }

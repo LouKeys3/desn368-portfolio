@@ -30,3 +30,35 @@ Tick a box by changing `[ ]` to `[x]` in this file. Then commit.
 - [x] **8. Move in any other CodePen project you want to keep.** It can go in any folder you choose inside `projects/`. Not sure what to move? Ask Professor Masingale.
 - [ ] **9. Make your homepage link only to your projects.** Take the old links off the homepage. Link each project by its folder: `projects/recipe/`, not a `codepen.app` address.
 - [ ] **10. Cut the last ties to CodePen.** Search the repository for `codepen` and `cdpn`. No page, stylesheet or script loads anything from those addresses. Then save a copy: Code, then Download ZIP.
+
+## AI use
+I used AI in in this page design and especially for code debugging and helping me understand where i need to correct more so in CSS rules. I used the Copilot AI chat integrated in the codespace together with gemini to help me correct code/write some parts of the code. Ai was heavily used to debug and correct my code in this page building. below are some prompts i used:
+
+1. i want you to help me in this about me section. the title appears to have a very long space bettween it and content. here is a screenshot which i need to make them look better when on desktop. this is my css code for about as well. where am i going wrong.
+
+/* about*/
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.about-grid figure {
+  margin: 0;
+}
+
+.about-grid img {
+  border-radius: 10px;
+  border: 2px solid var(--secondary);
+}
+
+2. my links are still changing color after I click them because of :visited—how do I style :link,:visited, :hover, and :active properly so they don't look broken
+
+3. my GitHub Pages deploy keeps failing with an error about multiple github-pages artifacts even after I made a small change—how do I fix it?
+
+4. now how do i upload a code i downloaded from my codepens to folders i have created without losing the connection between the pages in te downloaded code from the codepen for exaample index.html and case-study.html together with their styling style.css.
+
+5. i want to include favicon to this page i have already downloaded it from favicon generator into folder named assets.?
+
+6. 
+
