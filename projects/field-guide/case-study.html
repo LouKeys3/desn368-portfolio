@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beginner’s Guide to Houseplants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kavoon&family=Kumar+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header and hero section -->
+  <header>
+    <h1>Case Study: Beginner’s Guide to Houseplants</h1>
+    <img src="images/hero.png" alt="hero image for housplants">
+    <p>Bring your space to life with easy-to-follow tips for choosing, growing, and caring for your first houseplants.</p>
+  </header>
+  <hr>
+  <!--main content section -->
+  <main class="container">
+    <nav class="sidebar" aria-label="Main">
+      <ul>
+        <li><a href="index.html">←Back to Guide</a></li>
+      </ul>
+    </nav>
+
+  <div class="content">
+      <section id="section-1">
+        <h2>What design choices did you make and why?</h2>
+        <p>I chose a dark surface palette paired with typographic hierarchy so the field guide feels calm, focused & easy to scan while reading plant care notes. Defining color tokens once in :root and calling them with var(--...) functionality kept the theme consistent across index.html and case-study.html without repeating hex values everywhere.
+        </p>
+        <p>For the layout, I structured the guide around a clear hero header, a sticky navigation sidebar & selfcontained topic sections containing paragraphs, lists, code/spec blocks and placed images. Pairing narrative paragraphs with concise list items and <strong>pre & code</strong> blocks lets someone browsing for a quick watering or light rule find details rapidly instead of wading through a wall of text.
+        </p>
+      </section>
+      
+      <!-- section 2 -->
+      <section id="section-2">
+        <h2>What was difficult to code? How did you solve it?</h2>
+        <p>One of the trickiest parts was keeping decorative images and <strong>(pre and code)</strong>blocks contained inside each section without stretching past the section height or pushing elements wider than the column.Setting explicit size caps (max-width, max-height, and overflow-x: auto on code blocks) along with min-width: 0 on the flex content column prevented long lines or media from blowing out the layout</p>
+        <p>Another challenge was getting section jump links and multi-page navigation to behave predictably across both pages. Adding scroll-margin-top to sections kept headings from tucking awkwardly under sticky or top elements when jumping via anchor links, and keeping relative paths (style.css, index.html, and case-study.html) consistent ensured the footer links and Back to Guide link worked cleanly</p>
+      </section>
+
+      <!-- section 3 -->
+      <section id="section-3">
+        <h2>How did you adapt your design for mobile?</h2>
+        <p>I built the  desktop layout first using a flex container with a 300px sticky sidebar & a flexible content column, then used a single <strong>@media (max-width: 640px)</strong> block at the bottom of style.css to handle the narrow viewport. Keeping overflow-x: hidden on body helped stop accidental horizontal scrolling as the layout tightened down to 375px</p>
+        <p>At 640px and narrower, the flex container switches to <strong>flex-direction:</strong> column so the sections stack in a single readable column. The sidebar resets from sticky positioning to normal flow with its navigation links arranged cleanly, decorative placed images are hidden <strong>(display: none)</strong> so they do not crowd small screens and the footer action buttons stack vertically for easier tapping.</p>
+      </section>
+
+      <!-- section 4 -->
+      <section id="section-4">
+        <h2>What did you learn about Flexbox or CSS positioning?</h2>
+        <p>Working with Flexbox made it much clearer how flex items size and shrink by default, especially why <strong>.content</strong> needs <strong>min-width: 0</strong> so a child element with wide content does not keep the column wider than expected. Seeing how <strong>display: flex and flex-direction</strong> can switch a desktop side-by-side layout into a stacked mobile column with minimal overrides reinforced how much leverage Flexbox gives responsive design.</p>
+        <p>
+          I also learned how <strong>position: sticky</strong> depends on its parent container and <strong>align-self: flex-start.</strong> Without align-self: flex-start, a flex child stretches to match the full height of the row, leaving no room for the sidebar to travel as one scrollsdown the guide.
+        </p>
+      </section>
+
+      <!-- section 5 -->
+      <section id="section-5">
+        <h2>What would you add or change with more time?</h2>
+        <p>With more time, I would add a few more houseplant sections and extra care tips, like quick notes on repotting or common pest problems. I would also spend more time tweaking spacing, colors, and hover states so the page feels even closer to my Figma design.</p>
+        <p>
+          On the mobile view, I would test even more screen sizes and fine-tune how the sections and images line up on small phones. I would also like to add a few more details and examples to the case study as I keep practicing HTML and CSS.
+        </p>
+      </section>
+    </div>
+  </main>
+   <footer>
+    <small>Credits: Pexels & Houseplantlovers</small><br>
+    <small>&copy; 2026 Louis Keys | Interactive Field Guide</small>
+    <br>
+     <div class="footer-buttons">
+      <a href="https://loukeys3.github.io/desn368-portfolio/" rel="noopener noreferrer" target="_blank">View Portfolio</a>
+      <a href="case-study.html">Read Case Study</a>
+  </footer>
+</body>  
+</html>

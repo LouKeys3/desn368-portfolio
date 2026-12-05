@@ -1,0 +1,18 @@
+body {
+  background-color: #f4eedb;
+  background-image: url('https://www.transparenttextures.com/patterns/graphy.png'); /* a subtle grid/tile texture */
+  font-family: "VT323", monospace;
+  font-size: 24px;
+  color: #111111;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  padding: 31px;
+  padding: 30px;
+  border: 3px double currentColor;
+  margin: 24px;
+}
+
+h1{
+  color: #9f300e;
+}
