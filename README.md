@@ -28,8 +28,8 @@ Tick a box by changing `[ ]` to `[x]` in this file. Then commit.
 - [x] **6. Move your tribute in:** `projects/tribute/`.
 - [x] **7. Build your field guide here:** `projects/field-guide/`.
 - [x] **8. Move in any other CodePen project you want to keep.** It can go in any folder you choose inside `projects/`. Not sure what to move? Ask Professor Masingale.
-- [ ] **9. Make your homepage link only to your projects.** Take the old links off the homepage. Link each project by its folder: `projects/recipe/`, not a `codepen.app` address.
-- [ ] **10. Cut the last ties to CodePen.** Search the repository for `codepen` and `cdpn`. No page, stylesheet or script loads anything from those addresses. Then save a copy: Code, then Download ZIP.
+- [x] **9. Make your homepage link only to your projects.** Take the old links off the homepage. Link each project by its folder: `projects/recipe/`, not a `codepen.app` address.
+- [x] **10. Cut the last ties to CodePen.** Search the repository for `codepen` and `cdpn`. No page, stylesheet or script loads anything from those addresses. Then save a copy: Code, then Download ZIP.
 
 ## AI use
 I used AI in in this page design and especially for code debugging and helping me understand where i need to correct more so in CSS rules. I used the Copilot AI chat integrated in the codespace together with gemini to help me correct code/write some parts of the code. Ai was heavily used to debug and correct my code in this page building. below are some prompts i used:
